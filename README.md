@@ -2,7 +2,9 @@
 
 Kamu hastanelerinde çalışan sağlığı birimini yürütenler için tek dosyalık Türkçe rehber. İnternetsiz açılır, yazdırılabilir, bilgisayarda kayıt tutmaz.
 
-**Kullanmak için:** `Çalışan Sağlığı Birimi Rehberi.html` dosyasını indirip çift tıklayın.
+**İnternetten açmak için:** https://halilbayhann.github.io/calisan-sagligi-birimi/
+
+**İnternetsiz kullanmak için:** `Çalışan Sağlığı Birimi Rehberi.html` dosyasını indirip çift tıklayın.
 
 > Bu belge bir taslaktır. Tetkik listesini hastanenin işyeri hekimi, hukuki adımları kurumun hukuk birimi onaylamalıdır. Kesinleşmeyen konular rehberin "Kullanmadan önce teyit edilecekler" bölümündedir.
 
